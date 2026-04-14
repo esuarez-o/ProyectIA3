@@ -1,0 +1,36 @@
+
+=====================================
+REPORTE SIMPLIFICADO DE VENTAS
+=====================================
+Fecha y Hora: 12/04/2026 21:40:53
+
+RESUMEN GENERAL
+---------------
+Total de Ventas: S/. 487,261,584.28
+Total de Transacciones: 14,202
+Venta Promedio: S/. 34,309.36
+
+VENTAS POR SEDE
+---------------
+Santiago de Surco: S/. 284,258,267.66
+Ate: S/. 81,613,107.00
+San Miguel: S/. 81,572,199.94
+La Molina: S/. 39,818,009.68
+
+TOP 3 VENDEDORES
+----------------
+1. Norma Domínguez: S/. 43,310,718.82
+2. Laura Alonso: S/. 43,037,947.66
+3. Sebastián Sánchez: S/. 42,844,092.54
+
+RESUMEN FINANCIERO
+------------------
+- Ingresos Totales: S/. 487,261,584.28
+- Transacciones Procesadas: 14,202
+- Rendimiento por Transacción: S/. 34,309.36
+- IGV Aplicado: 16.0%
+
+=====================================
+Reporte generado automáticamente
+=====================================
+    
